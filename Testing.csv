@@ -1,0 +1,22 @@
+Skill,Category,Weight
+Manual Testing,Testing,10
+Test Case Design,Testing,9
+Test Execution,Testing,9
+Bug Tracking,Testing,10
+
+Selenium,Automation,10
+Automation Testing,Automation,9
+TestNG,Automation,8
+PyTest,Automation,8
+
+Java,Programming,7
+Python,Programming,7
+
+JIRA,Tools,9
+Test Management,Tools,8
+
+API Testing,Testing,9
+Postman,Tools,8
+
+Regression Testing,Testing,9
+Smoke Testing,Testing,8
